@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио студента IT-направления: backend на Python и PostgreSQL.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Мағжан Байжанов — портфолио</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#about">МБ</a>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <img class="avatar" src="img/avatar.svg" alt="Аватар: инициалы МБ" width="120" height="120">
+      <div>
+        <h1>Мағжан Байжанов</h1>
+        <p class="lead">Студент 1 курса колледжа, учусь на разработчика программного обеспечения. Больше всего мне нравится backend: базы данных PostgreSQL и приложения на Python.</p>
+        <p>Сейчас ищу стажировку junior backend-разработчиком, чтобы поработать над настоящим проектом в команде.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Навыки</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Hard skills</h3>
+          <ul>
+            <li>SQL и PostgreSQL: JOIN, подзапросы, представления, индексы, партиционирование, роли и права</li>
+            <li>Python: Flask, psycopg, pytest</li>
+            <li>HTML и CSS — базовый уровень</li>
+            <li>Git и GitHub — изучаю</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Soft skills</h3>
+          <ul>
+            <li>Довожу задачу до проверки тестами</li>
+            <li>Учусь планировать время по этапам</li>
+            <li>Английский — читаю техническую документацию</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Работа с ИИ</h3>
+          <ul>
+            <li>Составляю промпты по формуле «цель → аудитория → структура → стиль → ограничения»</li>
+            <li>Проверяю код от ИИ тестами и запуском</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Проекты</h2>
+      <div class="cards">
+        <article class="card project" data-id="search-system">
+          <h3>Система интеллектуального поиска</h3>
+          <p>Учебный проект по модулю «Администрирование баз данных». База знаний с полнотекстовым поиском на русском языке, рубриками, тегами и журналом поиска.</p>
+          <p class="tech">PostgreSQL 19 · Python · Flask · psycopg · pytest</p>
+          <ul>
+            <li>11 таблиц, 50 тысяч материалов, поиск с учётом словоформ (GIN-индекс)</li>
+            <li>Журнал поиска разбит на разделы по кварталам — запрос за месяц стал в 2,4 раза быстрее</li>
+            <li>Роли и права по принципу минимальных привилегий, 31 автотест</li>
+          </ul>
+          <button class="more" type="button">Подробнее</button>
+        </article>
+        <article class="card project" data-id="portfolio">
+          <h3>Сайт-портфолио</h3>
+          <p>Этот сайт. Сделан с помощью ИИ-ассистента по моим промптам и доработан вручную: адаптивная вёрстка, проверка безопасности, блок «Недавно просмотренные».</p>
+          <p class="tech">HTML · CSS · JavaScript · GitHub Pages</p>
+          <button class="more" type="button">Подробнее</button>
+        </article>
+      </div>
+      <div id="recent" class="recent" hidden>
+        <h3>Недавно просмотренные проекты</h3>
+        <ul id="recent-list"></ul>
+        <button id="recent-clear" class="link" type="button">Очистить историю</button>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <p>GitHub: <a href="https://github.com/magzanbajzanov">github.com/magzanbajzanov</a></p>
+      <p class="small">На сайте нет форм и счётчиков: я не собираю данные посетителей. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Мағжан Байжанов</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
